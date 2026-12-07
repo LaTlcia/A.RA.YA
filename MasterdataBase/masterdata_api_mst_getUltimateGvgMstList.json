@@ -226,6 +226,20 @@
         "eventImageId": 3,
         "announceMstId": 8256,
         "homeAppealImageId": 1783
+      },
+      {
+        "ultimateGvgMstId": 17,
+        "grandGvgMstId": 10016,
+        "preliminaryStartTime": 1796976000,
+        "preliminaryEndTime": 1802930399,
+        "gvgStartTime": 1802930400,
+        "gvgEndTime": 1804949999,
+        "resultStartTime": 1805011200,
+        "resultEndTime": 1805295599,
+        "eventName": "レギオンチャンピオンシップ ポインセチア杯",
+        "eventImageId": 4,
+        "announceMstId": 8434,
+        "homeAppealImageId": 1783
       }
     ]
   }

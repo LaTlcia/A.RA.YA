@@ -47533,6 +47533,15 @@
         "text": "全てを出し切る時です"
       },
       {
+        "ingameVoiceMstId": 105106005,
+        "type": 106,
+        "characterMstId": 105,
+        "styleType": 393,
+        "targetCharacterMstId": 0,
+        "cueName": "cv_battle_001_105-all_tactics_01",
+        "text": "一気に畳みかけましょう！"
+      },
+      {
         "ingameVoiceMstId": 105107001,
         "type": 107,
         "characterMstId": 105,
@@ -48116,6 +48125,15 @@
         "targetCharacterMstId": 0,
         "cueName": "cv_battle_001_106-all_tactics_02",
         "text": "作戦通りに頑張ります"
+      },
+      {
+        "ingameVoiceMstId": 106106003,
+        "type": 106,
+        "characterMstId": 106,
+        "styleType": 393,
+        "targetCharacterMstId": 0,
+        "cueName": "cv_battle_001_106-all_tactics_01",
+        "text": "これで戦いやすく……"
       },
       {
         "ingameVoiceMstId": 106107001,
@@ -61555,6 +61573,15 @@
         "text": "ひっくり返すわ！"
       },
       {
+        "ingameVoiceMstId": 135106004,
+        "type": 106,
+        "characterMstId": 135,
+        "styleType": 393,
+        "targetCharacterMstId": 0,
+        "cueName": "cv_battle_001_135-all_rareskill_02",
+        "text": "ひっくり返すわ！"
+      },
+      {
         "ingameVoiceMstId": 135107001,
         "type": 107,
         "characterMstId": 135,
@@ -62104,6 +62131,15 @@
         "text": "へへっ。レアスキルかーらーのーっ！"
       },
       {
+        "ingameVoiceMstId": 136106004,
+        "type": 106,
+        "characterMstId": 136,
+        "styleType": 393,
+        "targetCharacterMstId": 0,
+        "cueName": "cv_battle_001_136-all_rareskill_02",
+        "text": "へへっ。レアスキルかーらーのーっ！"
+      },
+      {
         "ingameVoiceMstId": 136107001,
         "type": 107,
         "characterMstId": 136,
@@ -62630,6 +62666,15 @@
         "type": 106,
         "characterMstId": 137,
         "styleType": 900,
+        "targetCharacterMstId": 0,
+        "cueName": "cv_battle_001_137-all_rareskill_02",
+        "text": "ここは私の出番ね！"
+      },
+      {
+        "ingameVoiceMstId": 137106005,
+        "type": 106,
+        "characterMstId": 137,
+        "styleType": 393,
         "targetCharacterMstId": 0,
         "cueName": "cv_battle_001_137-all_rareskill_02",
         "text": "ここは私の出番ね！"

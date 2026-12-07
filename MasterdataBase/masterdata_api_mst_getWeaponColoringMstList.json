@@ -8428,6 +8428,42 @@
         "colorIndex": 23
       },
       {
+        "weaponColoringMstId": 33801,
+        "uniqueId": 338,
+        "conditionType": 1,
+        "colorIndex": 1
+      },
+      {
+        "weaponColoringMstId": 33802,
+        "uniqueId": 338,
+        "conditionType": 2,
+        "colorIndex": 2
+      },
+      {
+        "weaponColoringMstId": 33803,
+        "uniqueId": 338,
+        "conditionType": 3,
+        "colorIndex": 3
+      },
+      {
+        "weaponColoringMstId": 33821,
+        "uniqueId": 338,
+        "conditionType": 255,
+        "colorIndex": 21
+      },
+      {
+        "weaponColoringMstId": 33822,
+        "uniqueId": 338,
+        "conditionType": 255,
+        "colorIndex": 22
+      },
+      {
+        "weaponColoringMstId": 33823,
+        "uniqueId": 338,
+        "conditionType": 255,
+        "colorIndex": 23
+      },
+      {
         "weaponColoringMstId": 205701,
         "uniqueId": 2057,
         "conditionType": 1,

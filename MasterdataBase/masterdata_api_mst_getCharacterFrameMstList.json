@@ -458,6 +458,30 @@
         "resourceId": 1021400,
         "startTime": 1792915200,
         "endTime": 1805011199
+      },
+      {
+        "characterFrameMstId": 101710182,
+        "name": "キャラクターフレーム金",
+        "description": "キャラクターのアイコンに表示される特別なフレーム",
+        "resourceId": 1018200,
+        "startTime": 1805011200,
+        "endTime": 1813478399
+      },
+      {
+        "characterFrameMstId": 101710183,
+        "name": "キャラクターフレーム銀",
+        "description": "キャラクターのアイコンに表示される特別なフレーム",
+        "resourceId": 1018300,
+        "startTime": 1805011200,
+        "endTime": 1813478399
+      },
+      {
+        "characterFrameMstId": 101710184,
+        "name": "キャラクターフレーム銅",
+        "description": "キャラクターのアイコンに表示される特別なフレーム",
+        "resourceId": 1018400,
+        "startTime": 1805011200,
+        "endTime": 1813478399
       }
     ]
   }

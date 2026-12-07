@@ -1592,6 +1592,72 @@
         "rareSkillId": 137,
         "target": 1,
         "directionType": 9
+      },
+      {
+        "rareSkillDetailDirectionMstId": 271,
+        "rareSkillId": 138,
+        "target": 1,
+        "directionType": 1
+      },
+      {
+        "rareSkillDetailDirectionMstId": 272,
+        "rareSkillId": 138,
+        "target": 1,
+        "directionType": 2
+      },
+      {
+        "rareSkillDetailDirectionMstId": 273,
+        "rareSkillId": 138,
+        "target": 6,
+        "directionType": 11
+      },
+      {
+        "rareSkillDetailDirectionMstId": 274,
+        "rareSkillId": 139,
+        "target": 3,
+        "directionType": 5
+      },
+      {
+        "rareSkillDetailDirectionMstId": 275,
+        "rareSkillId": 140,
+        "target": 1,
+        "directionType": 1
+      },
+      {
+        "rareSkillDetailDirectionMstId": 276,
+        "rareSkillId": 140,
+        "target": 6,
+        "directionType": 11
+      },
+      {
+        "rareSkillDetailDirectionMstId": 277,
+        "rareSkillId": 141,
+        "target": 1,
+        "directionType": 1
+      },
+      {
+        "rareSkillDetailDirectionMstId": 278,
+        "rareSkillId": 141,
+        "target": 1,
+        "directionType": 2
+      },
+      {
+        "rareSkillDetailDirectionMstId": 279,
+        "rareSkillId": 141,
+        "target": 1,
+        "directionType": 8
+      },
+      {
+        "rareSkillDetailDirectionMstId": 280,
+        "rareSkillId": 142,
+        "target": 2,
+        "directionType": 3
+      },
+      {
+        "rareSkillDetailDirectionMstId": 281,
+        "rareSkillId": 142,
+        "target": 2,
+        "directionType": 4
       }
     ]
   }

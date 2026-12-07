@@ -7634,6 +7634,27 @@
         "completeResourceId": 0
       },
       {
+        "missionTitleMstId": 11101,
+        "title": "メイキング☆クリスマス【個人】",
+        "completeMissionMstId": 11101001,
+        "specialMissionImageId": 4,
+        "completeResourceId": 3417
+      },
+      {
+        "missionTitleMstId": 11102,
+        "title": "メイキング☆クリスマス【レギオン】",
+        "completeMissionMstId": 11102001,
+        "specialMissionImageId": 4,
+        "completeResourceId": 3417
+      },
+      {
+        "missionTitleMstId": 11103,
+        "title": "メイキング☆クリスマス【デイリー】",
+        "completeMissionMstId": 0,
+        "specialMissionImageId": 0,
+        "completeResourceId": 0
+      },
+      {
         "missionTitleMstId": 12022,
         "title": "ブーステッド・フレンドイベントミッション",
         "completeMissionMstId": 0,

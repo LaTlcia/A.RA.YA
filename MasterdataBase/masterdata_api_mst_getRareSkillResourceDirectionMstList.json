@@ -877,6 +877,41 @@
         "duplicationCategory": 0,
         "loopPattern": 0,
         "effectId": 5
+      },
+      {
+        "rareSkillResourceDirectionMstId": 138,
+        "iconName": "NoelParadoxa",
+        "duplicationCategory": 5,
+        "loopPattern": 1,
+        "effectId": 38
+      },
+      {
+        "rareSkillResourceDirectionMstId": 139,
+        "iconName": "NoelPhantasm",
+        "duplicationCategory": 1,
+        "loopPattern": 1,
+        "effectId": 22
+      },
+      {
+        "rareSkillResourceDirectionMstId": 140,
+        "iconName": "NoelCirclitBreath",
+        "duplicationCategory": 5,
+        "loopPattern": 1,
+        "effectId": 82
+      },
+      {
+        "rareSkillResourceDirectionMstId": 141,
+        "iconName": "NoelLunar",
+        "duplicationCategory": 0,
+        "loopPattern": 0,
+        "effectId": 30
+      },
+      {
+        "rareSkillResourceDirectionMstId": 142,
+        "iconName": "NoelHeliosphere",
+        "duplicationCategory": 1,
+        "loopPattern": 2,
+        "effectId": 13
       }
     ]
   }

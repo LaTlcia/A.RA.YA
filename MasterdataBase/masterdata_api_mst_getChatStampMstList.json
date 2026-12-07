@@ -3856,6 +3856,18 @@
         "endTime": 1797173999
       },
       {
+        "chatStampMstId": 344,
+        "name": "レッツゴー！",
+        "characterMstId": 136,
+        "type": 1,
+        "howToGetText": "メイキング☆クリスマス【個人】特別ミッションで入手可能",
+        "transitionSceneName": "NULL",
+        "conditionValue1": 0,
+        "conditionValue2": 0,
+        "startTime": 1796698800,
+        "endTime": 1797865199
+      },
+      {
         "chatStampMstId": 362,
         "name": "ご奉仕いたします！",
         "characterMstId": 10,

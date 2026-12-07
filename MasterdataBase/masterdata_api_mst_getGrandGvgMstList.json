@@ -858,6 +858,20 @@
         "leagueType": 0
       },
       {
+        "grandGvgMstId": 62,
+        "entryStartTime": 1796976000,
+        "entryEndTime": 1797346799,
+        "gvgStartTime": 1797346800,
+        "gvgEndTime": 1797865199,
+        "resultStartTime": 1797926400,
+        "resultEndTime": 1798297199,
+        "featuredCardMstId": 304080,
+        "eventName": "",
+        "eventImageId": 0,
+        "isUltimateGvg": false,
+        "leagueType": 0
+      },
+      {
         "grandGvgMstId": 10000,
         "entryStartTime": 1671091199,
         "entryEndTime": 1671091199,
@@ -1075,6 +1089,20 @@
         "gvgEndTime": 1792853999,
         "resultStartTime": 1792915200,
         "resultEndTime": 1793199599,
+        "featuredCardMstId": 0,
+        "eventName": "",
+        "eventImageId": 0,
+        "isUltimateGvg": true,
+        "leagueType": 0
+      },
+      {
+        "grandGvgMstId": 10016,
+        "entryStartTime": 1802930399,
+        "entryEndTime": 1802930399,
+        "gvgStartTime": 1802930400,
+        "gvgEndTime": 1804949999,
+        "resultStartTime": 1805011200,
+        "resultEndTime": 1805295599,
         "featuredCardMstId": 0,
         "eventName": "",
         "eventImageId": 0,

@@ -6036,6 +6036,22 @@
         "hasNextComingSoon": false
       },
       {
+        "questAreaMstId": 839101,
+        "questMapMstId": 839,
+        "name": "メダルイベント",
+        "description": "メイキング☆クリスマス",
+        "mode": 1,
+        "hasNextComingSoon": false
+      },
+      {
+        "questAreaMstId": 839201,
+        "questMapMstId": 839,
+        "name": "メダルイベント",
+        "description": "メイキング☆クリスマス",
+        "mode": 2,
+        "hasNextComingSoon": false
+      },
+      {
         "questAreaMstId": 901101,
         "questMapMstId": 901,
         "name": "ライブ連動シナリオ",
