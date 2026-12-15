@@ -328,6 +328,33 @@
         "endTime": 1795852800
       },
       {
+        "battleAuraMstId": 71302,
+        "name": "オーラエフェクト青",
+        "description": "リリィに表示される特別なエフェクト",
+        "resourceId": 1,
+        "imageId": 1016200,
+        "startTime": 1797908400,
+        "endTime": 1801036800
+      },
+      {
+        "battleAuraMstId": 71303,
+        "name": "オーラエフェクト紫",
+        "description": "リリィに表示される特別なエフェクト",
+        "resourceId": 2,
+        "imageId": 1016300,
+        "startTime": 1797908400,
+        "endTime": 1801036800
+      },
+      {
+        "battleAuraMstId": 71304,
+        "name": "オーラエフェクト赤",
+        "description": "リリィに表示される特別なエフェクト",
+        "resourceId": 3,
+        "imageId": 1016400,
+        "startTime": 1797908400,
+        "endTime": 1801036800
+      },
+      {
         "battleAuraMstId": 1090102,
         "name": "オーラエフェクト赤",
         "description": "リリィに表示される特別なエフェクト",
