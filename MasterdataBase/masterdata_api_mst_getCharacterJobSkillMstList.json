@@ -4494,6 +4494,36 @@
         "cardType": 0
       },
       {
+        "characterJobSkillMstId": 1026151,
+        "characterJobMstId": 1026,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.ATK+2000",
+        "jobSkillType": 3,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1026152,
+        "characterJobMstId": 1026,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.DEF+2000",
+        "jobSkillType": 5,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1026161,
+        "characterJobMstId": 1026,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+8000",
+        "jobSkillType": 1,
+        "jobSkillValue": 8000,
+        "cardType": 0
+      },
+      {
         "characterJobSkillMstId": 1027011,
         "characterJobMstId": 1027,
         "characterJobSkillGroupId": 0,
@@ -4651,6 +4681,36 @@
         "name": "HP+1500",
         "jobSkillType": 1,
         "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1027151,
+        "characterJobMstId": 1027,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "ATK+2000",
+        "jobSkillType": 2,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1027152,
+        "characterJobMstId": 1027,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+2000",
+        "jobSkillType": 4,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1027161,
+        "characterJobMstId": 1027,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+8000",
+        "jobSkillType": 1,
+        "jobSkillValue": 8000,
         "cardType": 0
       },
       {
@@ -6304,6 +6364,36 @@
         "cardType": 0
       },
       {
+        "characterJobSkillMstId": 1040151,
+        "characterJobMstId": 1040,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "ATK+2000",
+        "jobSkillType": 2,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1040152,
+        "characterJobMstId": 1040,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+2000",
+        "jobSkillType": 4,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1040161,
+        "characterJobMstId": 1040,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+8000",
+        "jobSkillType": 1,
+        "jobSkillValue": 8000,
+        "cardType": 0
+      },
+      {
         "characterJobSkillMstId": 1041011,
         "characterJobMstId": 1041,
         "characterJobSkillGroupId": 0,
@@ -6461,6 +6551,36 @@
         "name": "HP+1500",
         "jobSkillType": 1,
         "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1041151,
+        "characterJobMstId": 1041,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+2000",
+        "jobSkillType": 4,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1041152,
+        "characterJobMstId": 1041,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.DEF+2000",
+        "jobSkillType": 5,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1041161,
+        "characterJobMstId": 1041,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+8000",
+        "jobSkillType": 1,
+        "jobSkillValue": 8000,
         "cardType": 0
       },
       {
@@ -6624,6 +6744,36 @@
         "cardType": 0
       },
       {
+        "characterJobSkillMstId": 1042151,
+        "characterJobMstId": 1042,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.ATK+2000",
+        "jobSkillType": 3,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1042152,
+        "characterJobMstId": 1042,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.DEF+2000",
+        "jobSkillType": 5,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1042161,
+        "characterJobMstId": 1042,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+8000",
+        "jobSkillType": 1,
+        "jobSkillValue": 8000,
+        "cardType": 0
+      },
+      {
         "characterJobSkillMstId": 1043011,
         "characterJobMstId": 1043,
         "characterJobSkillGroupId": 0,
@@ -6781,6 +6931,36 @@
         "name": "HP+1500",
         "jobSkillType": 1,
         "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1043151,
+        "characterJobMstId": 1043,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "ATK+2000",
+        "jobSkillType": 2,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1043152,
+        "characterJobMstId": 1043,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+2000",
+        "jobSkillType": 4,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1043161,
+        "characterJobMstId": 1043,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+8000",
+        "jobSkillType": 1,
+        "jobSkillValue": 8000,
         "cardType": 0
       },
       {
@@ -6944,6 +7124,36 @@
         "cardType": 0
       },
       {
+        "characterJobSkillMstId": 1044151,
+        "characterJobMstId": 1044,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.ATK+2000",
+        "jobSkillType": 3,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1044152,
+        "characterJobMstId": 1044,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.DEF+2000",
+        "jobSkillType": 5,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1044161,
+        "characterJobMstId": 1044,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+8000",
+        "jobSkillType": 1,
+        "jobSkillValue": 8000,
+        "cardType": 0
+      },
+      {
         "characterJobSkillMstId": 1045011,
         "characterJobMstId": 1045,
         "characterJobSkillGroupId": 0,
@@ -7104,6 +7314,36 @@
         "cardType": 0
       },
       {
+        "characterJobSkillMstId": 1045151,
+        "characterJobMstId": 1045,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "ATK+2000",
+        "jobSkillType": 2,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1045152,
+        "characterJobMstId": 1045,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+2000",
+        "jobSkillType": 4,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1045161,
+        "characterJobMstId": 1045,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+8000",
+        "jobSkillType": 1,
+        "jobSkillValue": 8000,
+        "cardType": 0
+      },
+      {
         "characterJobSkillMstId": 1046011,
         "characterJobMstId": 1046,
         "characterJobSkillGroupId": 0,
@@ -7261,6 +7501,36 @@
         "name": "HP+1500",
         "jobSkillType": 1,
         "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1046151,
+        "characterJobMstId": 1046,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "ATK+2000",
+        "jobSkillType": 2,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1046152,
+        "characterJobMstId": 1046,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+2000",
+        "jobSkillType": 4,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1046161,
+        "characterJobMstId": 1046,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+8000",
+        "jobSkillType": 1,
+        "jobSkillValue": 8000,
         "cardType": 0
       },
       {
@@ -9188,6 +9458,56 @@
         "characterJobMstId": 1081,
         "characterJobSkillGroupId": 0,
         "level": 14,
+        "name": "DEF+1500",
+        "jobSkillType": 10,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1081151,
+        "characterJobMstId": 1081,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "ATK+500",
+        "jobSkillType": 2,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1081152,
+        "characterJobMstId": 1081,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+500",
+        "jobSkillType": 4,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1081153,
+        "characterJobMstId": 1081,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "HP+500",
+        "jobSkillType": 1,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1081161,
+        "characterJobMstId": 1081,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "ATK+1500",
+        "jobSkillType": 8,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 1081162,
+        "characterJobMstId": 1081,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
         "name": "DEF+1500",
         "jobSkillType": 10,
         "jobSkillValue": 1500,
@@ -44904,6 +45224,106 @@
         "cardType": 0
       },
       {
+        "characterJobSkillMstId": 39026111,
+        "characterJobMstId": 39026,
+        "characterJobSkillGroupId": 0,
+        "level": 11,
+        "name": "Sp.DEF+1500",
+        "jobSkillType": 5,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39026112,
+        "characterJobMstId": 39026,
+        "characterJobSkillGroupId": 0,
+        "level": 11,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39026121,
+        "characterJobMstId": 39026,
+        "characterJobSkillGroupId": 0,
+        "level": 12,
+        "name": "DEF+1000",
+        "jobSkillType": 4,
+        "jobSkillValue": 1000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39026122,
+        "characterJobMstId": 39026,
+        "characterJobSkillGroupId": 0,
+        "level": 12,
+        "name": "Sp.DEF+1000",
+        "jobSkillType": 5,
+        "jobSkillValue": 1000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39026131,
+        "characterJobMstId": 39026,
+        "characterJobSkillGroupId": 0,
+        "level": 13,
+        "name": "DEF+1500",
+        "jobSkillType": 4,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39026132,
+        "characterJobMstId": 39026,
+        "characterJobSkillGroupId": 0,
+        "level": 13,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39026141,
+        "characterJobMstId": 39026,
+        "characterJobSkillGroupId": 0,
+        "level": 14,
+        "name": "HP+5000",
+        "jobSkillType": 1,
+        "jobSkillValue": 5000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39026151,
+        "characterJobMstId": 39026,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+2500",
+        "jobSkillType": 4,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39026152,
+        "characterJobMstId": 39026,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.DEF+2500",
+        "jobSkillType": 5,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39026161,
+        "characterJobMstId": 39026,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+10000",
+        "jobSkillType": 1,
+        "jobSkillValue": 10000,
+        "cardType": 0
+      },
+      {
         "characterJobSkillMstId": 39040011,
         "characterJobMstId": 39040,
         "characterJobSkillGroupId": 0,
@@ -45001,6 +45421,106 @@
         "name": "ATK+1500",
         "jobSkillType": 8,
         "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39040111,
+        "characterJobMstId": 39040,
+        "characterJobSkillGroupId": 0,
+        "level": 11,
+        "name": "Sp.ATK+1500",
+        "jobSkillType": 3,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39040112,
+        "characterJobMstId": 39040,
+        "characterJobSkillGroupId": 0,
+        "level": 11,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39040121,
+        "characterJobMstId": 39040,
+        "characterJobSkillGroupId": 0,
+        "level": 12,
+        "name": "ATK+1000",
+        "jobSkillType": 2,
+        "jobSkillValue": 1000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39040122,
+        "characterJobMstId": 39040,
+        "characterJobSkillGroupId": 0,
+        "level": 12,
+        "name": "Sp.ATK+1000",
+        "jobSkillType": 3,
+        "jobSkillValue": 1000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39040131,
+        "characterJobMstId": 39040,
+        "characterJobSkillGroupId": 0,
+        "level": 13,
+        "name": "ATK+1500",
+        "jobSkillType": 2,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39040132,
+        "characterJobMstId": 39040,
+        "characterJobSkillGroupId": 0,
+        "level": 13,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39040141,
+        "characterJobMstId": 39040,
+        "characterJobSkillGroupId": 0,
+        "level": 14,
+        "name": "HP+5000",
+        "jobSkillType": 1,
+        "jobSkillValue": 5000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39040151,
+        "characterJobMstId": 39040,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "ATK+2500",
+        "jobSkillType": 2,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39040152,
+        "characterJobMstId": 39040,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.ATK+2500",
+        "jobSkillType": 3,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39040161,
+        "characterJobMstId": 39040,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+10000",
+        "jobSkillType": 1,
+        "jobSkillValue": 10000,
         "cardType": 0
       },
       {
@@ -45104,6 +45624,106 @@
         "cardType": 0
       },
       {
+        "characterJobSkillMstId": 39042111,
+        "characterJobMstId": 39042,
+        "characterJobSkillGroupId": 0,
+        "level": 11,
+        "name": "DEF+1500",
+        "jobSkillType": 4,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39042112,
+        "characterJobMstId": 39042,
+        "characterJobSkillGroupId": 0,
+        "level": 11,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39042121,
+        "characterJobMstId": 39042,
+        "characterJobSkillGroupId": 0,
+        "level": 12,
+        "name": "ATK+1000",
+        "jobSkillType": 2,
+        "jobSkillValue": 1000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39042122,
+        "characterJobMstId": 39042,
+        "characterJobSkillGroupId": 0,
+        "level": 12,
+        "name": "DEF+1000",
+        "jobSkillType": 4,
+        "jobSkillValue": 1000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39042131,
+        "characterJobMstId": 39042,
+        "characterJobSkillGroupId": 0,
+        "level": 13,
+        "name": "ATK+1500",
+        "jobSkillType": 2,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39042132,
+        "characterJobMstId": 39042,
+        "characterJobSkillGroupId": 0,
+        "level": 13,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39042141,
+        "characterJobMstId": 39042,
+        "characterJobSkillGroupId": 0,
+        "level": 14,
+        "name": "HP+5000",
+        "jobSkillType": 1,
+        "jobSkillValue": 5000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39042151,
+        "characterJobMstId": 39042,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "ATK+2500",
+        "jobSkillType": 2,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39042152,
+        "characterJobMstId": 39042,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+2500",
+        "jobSkillType": 4,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39042161,
+        "characterJobMstId": 39042,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+10000",
+        "jobSkillType": 1,
+        "jobSkillValue": 10000,
+        "cardType": 0
+      },
+      {
         "characterJobSkillMstId": 39043011,
         "characterJobMstId": 39043,
         "characterJobSkillGroupId": 0,
@@ -45201,6 +45821,106 @@
         "name": "DEF+1500",
         "jobSkillType": 10,
         "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39043111,
+        "characterJobMstId": 39043,
+        "characterJobSkillGroupId": 0,
+        "level": 11,
+        "name": "Sp.DEF+1500",
+        "jobSkillType": 5,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39043112,
+        "characterJobMstId": 39043,
+        "characterJobSkillGroupId": 0,
+        "level": 11,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39043121,
+        "characterJobMstId": 39043,
+        "characterJobSkillGroupId": 0,
+        "level": 12,
+        "name": "DEF+1000",
+        "jobSkillType": 4,
+        "jobSkillValue": 1000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39043122,
+        "characterJobMstId": 39043,
+        "characterJobSkillGroupId": 0,
+        "level": 12,
+        "name": "Sp.DEF+1000",
+        "jobSkillType": 5,
+        "jobSkillValue": 1000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39043131,
+        "characterJobMstId": 39043,
+        "characterJobSkillGroupId": 0,
+        "level": 13,
+        "name": "DEF+1500",
+        "jobSkillType": 4,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39043132,
+        "characterJobMstId": 39043,
+        "characterJobSkillGroupId": 0,
+        "level": 13,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39043141,
+        "characterJobMstId": 39043,
+        "characterJobSkillGroupId": 0,
+        "level": 14,
+        "name": "HP+5000",
+        "jobSkillType": 1,
+        "jobSkillValue": 5000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39043151,
+        "characterJobMstId": 39043,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+2500",
+        "jobSkillType": 4,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39043152,
+        "characterJobMstId": 39043,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.DEF+2500",
+        "jobSkillType": 5,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39043161,
+        "characterJobMstId": 39043,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+10000",
+        "jobSkillType": 1,
+        "jobSkillValue": 10000,
         "cardType": 0
       },
       {
@@ -45304,6 +46024,106 @@
         "cardType": 0
       },
       {
+        "characterJobSkillMstId": 39044111,
+        "characterJobMstId": 39044,
+        "characterJobSkillGroupId": 0,
+        "level": 11,
+        "name": "Sp.DEF+1500",
+        "jobSkillType": 5,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39044112,
+        "characterJobMstId": 39044,
+        "characterJobSkillGroupId": 0,
+        "level": 11,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39044121,
+        "characterJobMstId": 39044,
+        "characterJobSkillGroupId": 0,
+        "level": 12,
+        "name": "DEF+1000",
+        "jobSkillType": 4,
+        "jobSkillValue": 1000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39044122,
+        "characterJobMstId": 39044,
+        "characterJobSkillGroupId": 0,
+        "level": 12,
+        "name": "Sp.DEF+1000",
+        "jobSkillType": 5,
+        "jobSkillValue": 1000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39044131,
+        "characterJobMstId": 39044,
+        "characterJobSkillGroupId": 0,
+        "level": 13,
+        "name": "DEF+1500",
+        "jobSkillType": 4,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39044132,
+        "characterJobMstId": 39044,
+        "characterJobSkillGroupId": 0,
+        "level": 13,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39044141,
+        "characterJobMstId": 39044,
+        "characterJobSkillGroupId": 0,
+        "level": 14,
+        "name": "HP+5000",
+        "jobSkillType": 1,
+        "jobSkillValue": 5000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39044151,
+        "characterJobMstId": 39044,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+2500",
+        "jobSkillType": 4,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39044152,
+        "characterJobMstId": 39044,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.DEF+2500",
+        "jobSkillType": 5,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39044161,
+        "characterJobMstId": 39044,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+10000",
+        "jobSkillType": 1,
+        "jobSkillValue": 10000,
+        "cardType": 0
+      },
+      {
         "characterJobSkillMstId": 39045011,
         "characterJobMstId": 39045,
         "characterJobSkillGroupId": 0,
@@ -45404,6 +46224,106 @@
         "cardType": 0
       },
       {
+        "characterJobSkillMstId": 39045111,
+        "characterJobMstId": 39045,
+        "characterJobSkillGroupId": 0,
+        "level": 11,
+        "name": "Sp.DEF+1500",
+        "jobSkillType": 5,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39045112,
+        "characterJobMstId": 39045,
+        "characterJobSkillGroupId": 0,
+        "level": 11,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39045121,
+        "characterJobMstId": 39045,
+        "characterJobSkillGroupId": 0,
+        "level": 12,
+        "name": "Sp.ATK+1000",
+        "jobSkillType": 3,
+        "jobSkillValue": 1000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39045122,
+        "characterJobMstId": 39045,
+        "characterJobSkillGroupId": 0,
+        "level": 12,
+        "name": "Sp.DEF+1000",
+        "jobSkillType": 5,
+        "jobSkillValue": 1000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39045131,
+        "characterJobMstId": 39045,
+        "characterJobSkillGroupId": 0,
+        "level": 13,
+        "name": "Sp.ATK+1500",
+        "jobSkillType": 3,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39045132,
+        "characterJobMstId": 39045,
+        "characterJobSkillGroupId": 0,
+        "level": 13,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39045141,
+        "characterJobMstId": 39045,
+        "characterJobSkillGroupId": 0,
+        "level": 14,
+        "name": "HP+5000",
+        "jobSkillType": 1,
+        "jobSkillValue": 5000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39045151,
+        "characterJobMstId": 39045,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.ATK+2500",
+        "jobSkillType": 3,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39045152,
+        "characterJobMstId": 39045,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.DEF+2500",
+        "jobSkillType": 5,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39045161,
+        "characterJobMstId": 39045,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+10000",
+        "jobSkillType": 1,
+        "jobSkillValue": 10000,
+        "cardType": 0
+      },
+      {
         "characterJobSkillMstId": 39046011,
         "characterJobMstId": 39046,
         "characterJobSkillGroupId": 0,
@@ -45501,6 +46421,106 @@
         "name": "ATK+1500",
         "jobSkillType": 8,
         "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39046111,
+        "characterJobMstId": 39046,
+        "characterJobSkillGroupId": 0,
+        "level": 11,
+        "name": "DEF+1500",
+        "jobSkillType": 4,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39046112,
+        "characterJobMstId": 39046,
+        "characterJobSkillGroupId": 0,
+        "level": 11,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39046121,
+        "characterJobMstId": 39046,
+        "characterJobSkillGroupId": 0,
+        "level": 12,
+        "name": "ATK+1000",
+        "jobSkillType": 2,
+        "jobSkillValue": 1000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39046122,
+        "characterJobMstId": 39046,
+        "characterJobSkillGroupId": 0,
+        "level": 12,
+        "name": "DEF+1000",
+        "jobSkillType": 4,
+        "jobSkillValue": 1000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39046131,
+        "characterJobMstId": 39046,
+        "characterJobSkillGroupId": 0,
+        "level": 13,
+        "name": "ATK+1500",
+        "jobSkillType": 2,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39046132,
+        "characterJobMstId": 39046,
+        "characterJobSkillGroupId": 0,
+        "level": 13,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39046141,
+        "characterJobMstId": 39046,
+        "characterJobSkillGroupId": 0,
+        "level": 14,
+        "name": "HP+5000",
+        "jobSkillType": 1,
+        "jobSkillValue": 5000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39046151,
+        "characterJobMstId": 39046,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "ATK+2500",
+        "jobSkillType": 2,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39046152,
+        "characterJobMstId": 39046,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+2500",
+        "jobSkillType": 4,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 39046161,
+        "characterJobMstId": 39046,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "HP+10000",
+        "jobSkillType": 1,
+        "jobSkillValue": 10000,
         "cardType": 0
       },
       {
@@ -51874,6 +52894,56 @@
         "cardType": 0
       },
       {
+        "characterJobSkillMstId": 50002151,
+        "characterJobMstId": 50002,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "ATK+500",
+        "jobSkillType": 2,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 50002152,
+        "characterJobMstId": 50002,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+500",
+        "jobSkillType": 4,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 50002153,
+        "characterJobMstId": 50002,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "HP+500",
+        "jobSkillType": 1,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 50002161,
+        "characterJobMstId": 50002,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "ATK+1500",
+        "jobSkillType": 8,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 50002162,
+        "characterJobMstId": 50002,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "DEF+1500",
+        "jobSkillType": 10,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
         "characterJobSkillMstId": 50005011,
         "characterJobMstId": 50005,
         "characterJobSkillGroupId": 0,
@@ -52208,6 +53278,56 @@
         "characterJobMstId": 50006,
         "characterJobSkillGroupId": 0,
         "level": 14,
+        "name": "DEF+1500",
+        "jobSkillType": 10,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 50006151,
+        "characterJobMstId": 50006,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "ATK+500",
+        "jobSkillType": 2,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 50006152,
+        "characterJobMstId": 50006,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+500",
+        "jobSkillType": 4,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 50006153,
+        "characterJobMstId": 50006,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "HP+500",
+        "jobSkillType": 1,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 50006161,
+        "characterJobMstId": 50006,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "ATK+1500",
+        "jobSkillType": 8,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 50006162,
+        "characterJobMstId": 50006,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
         "name": "DEF+1500",
         "jobSkillType": 10,
         "jobSkillValue": 1500,
@@ -52888,6 +54008,56 @@
         "characterJobMstId": 50017,
         "characterJobSkillGroupId": 0,
         "level": 14,
+        "name": "Sp.DEF+1500",
+        "jobSkillType": 11,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 50017151,
+        "characterJobMstId": 50017,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.ATK+500",
+        "jobSkillType": 3,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 50017152,
+        "characterJobMstId": 50017,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.DEF+500",
+        "jobSkillType": 5,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 50017153,
+        "characterJobMstId": 50017,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "HP+500",
+        "jobSkillType": 1,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 50017161,
+        "characterJobMstId": 50017,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "Sp.ATK+1500",
+        "jobSkillType": 9,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 50017162,
+        "characterJobMstId": 50017,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
         "name": "Sp.DEF+1500",
         "jobSkillType": 11,
         "jobSkillValue": 1500,
@@ -53674,6 +54844,56 @@
         "cardType": 0
       },
       {
+        "characterJobSkillMstId": 51008151,
+        "characterJobMstId": 51008,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.ATK+500",
+        "jobSkillType": 3,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 51008152,
+        "characterJobMstId": 51008,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.DEF+500",
+        "jobSkillType": 5,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 51008153,
+        "characterJobMstId": 51008,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "HP+500",
+        "jobSkillType": 1,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 51008161,
+        "characterJobMstId": 51008,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "Sp.ATK+1500",
+        "jobSkillType": 9,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 51008162,
+        "characterJobMstId": 51008,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "Sp.DEF+1500",
+        "jobSkillType": 11,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
         "characterJobSkillMstId": 52010011,
         "characterJobMstId": 52010,
         "characterJobSkillGroupId": 0,
@@ -53838,6 +55058,56 @@
         "characterJobMstId": 52010,
         "characterJobSkillGroupId": 0,
         "level": 14,
+        "name": "DEF+1500",
+        "jobSkillType": 10,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 52010151,
+        "characterJobMstId": 52010,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "ATK+500",
+        "jobSkillType": 2,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 52010152,
+        "characterJobMstId": 52010,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+500",
+        "jobSkillType": 4,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 52010153,
+        "characterJobMstId": 52010,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "HP+500",
+        "jobSkillType": 1,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 52010161,
+        "characterJobMstId": 52010,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "ATK+1500",
+        "jobSkillType": 8,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 52010162,
+        "characterJobMstId": 52010,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
         "name": "DEF+1500",
         "jobSkillType": 10,
         "jobSkillValue": 1500,
@@ -54228,6 +55498,56 @@
         "characterJobMstId": 52013,
         "characterJobSkillGroupId": 0,
         "level": 14,
+        "name": "Sp.DEF+1500",
+        "jobSkillType": 11,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 52013151,
+        "characterJobMstId": 52013,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.ATK+500",
+        "jobSkillType": 3,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 52013152,
+        "characterJobMstId": 52013,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.DEF+500",
+        "jobSkillType": 5,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 52013153,
+        "characterJobMstId": 52013,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "HP+500",
+        "jobSkillType": 1,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 52013161,
+        "characterJobMstId": 52013,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "Sp.ATK+1500",
+        "jobSkillType": 9,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 52013162,
+        "characterJobMstId": 52013,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
         "name": "Sp.DEF+1500",
         "jobSkillType": 11,
         "jobSkillValue": 1500,
@@ -56324,6 +57644,56 @@
         "cardType": 0
       },
       {
+        "characterJobSkillMstId": 58001151,
+        "characterJobMstId": 58001,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.ATK+500",
+        "jobSkillType": 3,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 58001152,
+        "characterJobMstId": 58001,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.DEF+500",
+        "jobSkillType": 5,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 58001153,
+        "characterJobMstId": 58001,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "HP+500",
+        "jobSkillType": 1,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 58001161,
+        "characterJobMstId": 58001,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "Sp.ATK+1500",
+        "jobSkillType": 9,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 58001162,
+        "characterJobMstId": 58001,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "Sp.DEF+1500",
+        "jobSkillType": 11,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
         "characterJobSkillMstId": 58002011,
         "characterJobMstId": 58002,
         "characterJobSkillGroupId": 0,
@@ -56491,6 +57861,56 @@
         "name": "Sp.ATK+50",
         "jobSkillType": 9,
         "jobSkillValue": 50,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 58002151,
+        "characterJobMstId": 58002,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.ATK+500",
+        "jobSkillType": 3,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 58002152,
+        "characterJobMstId": 58002,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.DEF+500",
+        "jobSkillType": 5,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 58002153,
+        "characterJobMstId": 58002,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "HP+500",
+        "jobSkillType": 1,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 58002161,
+        "characterJobMstId": 58002,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "Sp.ATK+1500",
+        "jobSkillType": 9,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 58002162,
+        "characterJobMstId": 58002,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "Sp.DEF+1500",
+        "jobSkillType": 11,
+        "jobSkillValue": 1500,
         "cardType": 0
       },
       {
@@ -61160,6 +62580,56 @@
         "level": 14,
         "name": "DEF+1500",
         "jobSkillType": 10,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 67001151,
+        "characterJobMstId": 67001,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "DEF+500",
+        "jobSkillType": 4,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 67001152,
+        "characterJobMstId": 67001,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "Sp.DEF+500",
+        "jobSkillType": 5,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 67001153,
+        "characterJobMstId": 67001,
+        "characterJobSkillGroupId": 0,
+        "level": 15,
+        "name": "HP+500",
+        "jobSkillType": 1,
+        "jobSkillValue": 500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 67001161,
+        "characterJobMstId": 67001,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "DEF+1500",
+        "jobSkillType": 10,
+        "jobSkillValue": 1500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 67001162,
+        "characterJobMstId": 67001,
+        "characterJobSkillGroupId": 0,
+        "level": 16,
+        "name": "Sp.DEF+1500",
+        "jobSkillType": 11,
         "jobSkillValue": 1500,
         "cardType": 0
       },
@@ -84918,9 +86388,9 @@
         "characterJobMstId": 0,
         "characterJobSkillGroupId": 160401,
         "level": 11,
-        "name": "",
-        "jobSkillType": 0,
-        "jobSkillValue": 0,
+        "name": "Sp.DEF+1500",
+        "jobSkillType": 5,
+        "jobSkillValue": 1500,
         "cardType": 0
       },
       {
@@ -84928,9 +86398,9 @@
         "characterJobMstId": 0,
         "characterJobSkillGroupId": 160401,
         "level": 11,
-        "name": "",
-        "jobSkillType": 0,
-        "jobSkillValue": 0,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
         "cardType": 0
       },
       {
@@ -84938,19 +86408,19 @@
         "characterJobMstId": 0,
         "characterJobSkillGroupId": 160401,
         "level": 12,
-        "name": "",
-        "jobSkillType": 0,
-        "jobSkillValue": 0,
+        "name": "Sp.ATK+1000",
+        "jobSkillType": 3,
+        "jobSkillValue": 1000,
         "cardType": 0
       },
       {
         "characterJobSkillMstId": 160401131,
         "characterJobMstId": 0,
         "characterJobSkillGroupId": 160401,
-        "level": 13,
-        "name": "",
-        "jobSkillType": 0,
-        "jobSkillValue": 0,
+        "level": 12,
+        "name": "Sp.DEF+1000",
+        "jobSkillType": 5,
+        "jobSkillValue": 1000,
         "cardType": 0
       },
       {
@@ -84958,19 +86428,19 @@
         "characterJobMstId": 0,
         "characterJobSkillGroupId": 160401,
         "level": 13,
-        "name": "",
-        "jobSkillType": 0,
-        "jobSkillValue": 0,
+        "name": "Sp.ATK+1500",
+        "jobSkillType": 3,
+        "jobSkillValue": 1500,
         "cardType": 0
       },
       {
         "characterJobSkillMstId": 160401141,
         "characterJobMstId": 0,
         "characterJobSkillGroupId": 160401,
-        "level": 14,
-        "name": "",
-        "jobSkillType": 0,
-        "jobSkillValue": 0,
+        "level": 13,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
         "cardType": 0
       },
       {
@@ -84978,9 +86448,39 @@
         "characterJobMstId": 0,
         "characterJobSkillGroupId": 160401,
         "level": 14,
-        "name": "",
-        "jobSkillType": 0,
-        "jobSkillValue": 0,
+        "name": "HP+5000",
+        "jobSkillType": 1,
+        "jobSkillValue": 5000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 160401151,
+        "characterJobMstId": 0,
+        "characterJobSkillGroupId": 160401,
+        "level": 15,
+        "name": "Sp.ATK+2500",
+        "jobSkillType": 3,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 160401152,
+        "characterJobMstId": 0,
+        "characterJobSkillGroupId": 160401,
+        "level": 15,
+        "name": "Sp.DEF+2500",
+        "jobSkillType": 5,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 160401161,
+        "characterJobMstId": 0,
+        "characterJobSkillGroupId": 160401,
+        "level": 16,
+        "name": "HP+10000",
+        "jobSkillType": 1,
+        "jobSkillValue": 10000,
         "cardType": 0
       },
       {
@@ -85428,9 +86928,9 @@
         "characterJobMstId": 0,
         "characterJobSkillGroupId": 160601,
         "level": 11,
-        "name": "",
-        "jobSkillType": 0,
-        "jobSkillValue": 0,
+        "name": "Sp.ATK+1500",
+        "jobSkillType": 3,
+        "jobSkillValue": 1500,
         "cardType": 0
       },
       {
@@ -85438,9 +86938,9 @@
         "characterJobMstId": 0,
         "characterJobSkillGroupId": 160601,
         "level": 11,
-        "name": "",
-        "jobSkillType": 0,
-        "jobSkillValue": 0,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
         "cardType": 0
       },
       {
@@ -85448,19 +86948,19 @@
         "characterJobMstId": 0,
         "characterJobSkillGroupId": 160601,
         "level": 12,
-        "name": "",
-        "jobSkillType": 0,
-        "jobSkillValue": 0,
+        "name": "ATK+1000",
+        "jobSkillType": 2,
+        "jobSkillValue": 1000,
         "cardType": 0
       },
       {
         "characterJobSkillMstId": 160601131,
         "characterJobMstId": 0,
         "characterJobSkillGroupId": 160601,
-        "level": 13,
-        "name": "",
-        "jobSkillType": 0,
-        "jobSkillValue": 0,
+        "level": 12,
+        "name": "Sp.ATK+1000",
+        "jobSkillType": 3,
+        "jobSkillValue": 1000,
         "cardType": 0
       },
       {
@@ -85468,19 +86968,19 @@
         "characterJobMstId": 0,
         "characterJobSkillGroupId": 160601,
         "level": 13,
-        "name": "",
-        "jobSkillType": 0,
-        "jobSkillValue": 0,
+        "name": "ATK+1500",
+        "jobSkillType": 2,
+        "jobSkillValue": 1500,
         "cardType": 0
       },
       {
         "characterJobSkillMstId": 160601141,
         "characterJobMstId": 0,
         "characterJobSkillGroupId": 160601,
-        "level": 14,
-        "name": "",
-        "jobSkillType": 0,
-        "jobSkillValue": 0,
+        "level": 13,
+        "name": "HP+2000",
+        "jobSkillType": 1,
+        "jobSkillValue": 2000,
         "cardType": 0
       },
       {
@@ -85488,9 +86988,39 @@
         "characterJobMstId": 0,
         "characterJobSkillGroupId": 160601,
         "level": 14,
-        "name": "",
-        "jobSkillType": 0,
-        "jobSkillValue": 0,
+        "name": "HP+5000",
+        "jobSkillType": 1,
+        "jobSkillValue": 5000,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 160601151,
+        "characterJobMstId": 0,
+        "characterJobSkillGroupId": 160601,
+        "level": 15,
+        "name": "ATK+2500",
+        "jobSkillType": 2,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 160601152,
+        "characterJobMstId": 0,
+        "characterJobSkillGroupId": 160601,
+        "level": 15,
+        "name": "Sp.ATK+2500",
+        "jobSkillType": 3,
+        "jobSkillValue": 2500,
+        "cardType": 0
+      },
+      {
+        "characterJobSkillMstId": 160601161,
+        "characterJobMstId": 0,
+        "characterJobSkillGroupId": 160601,
+        "level": 16,
+        "name": "HP+10000",
+        "jobSkillType": 1,
+        "jobSkillValue": 10000,
         "cardType": 0
       },
       {

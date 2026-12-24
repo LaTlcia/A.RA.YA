@@ -702,7 +702,7 @@
       {
         "chatStampMstId": 62,
         "name": "フルブル鶴紗01",
-        "characterMstId": 4,
+        "characterMstId": 5,
         "type": 9,
         "howToGetText": "月刊ブシロードのシリアルキャンペーンで入手可能",
         "transitionSceneName": "NULL",
@@ -3856,6 +3856,18 @@
         "endTime": 1797173999
       },
       {
+        "chatStampMstId": 343,
+        "name": "おやすみ",
+        "characterMstId": 5,
+        "type": 1,
+        "howToGetText": "「クリエイターズスタンプパック」を購入することで入手可能",
+        "transitionSceneName": "NULL",
+        "conditionValue1": 0,
+        "conditionValue2": 0,
+        "startTime": 1798686000,
+        "endTime": 1801364399
+      },
+      {
         "chatStampMstId": 344,
         "name": "レッツゴー！",
         "characterMstId": 136,
@@ -3866,6 +3878,30 @@
         "conditionValue2": 0,
         "startTime": 1796698800,
         "endTime": 1797865199
+      },
+      {
+        "chatStampMstId": 345,
+        "name": "とっておきです♡",
+        "characterMstId": 105,
+        "type": 2,
+        "howToGetText": "「クリエイターズスタンプパック」を購入することで入手可能",
+        "transitionSceneName": "NULL",
+        "conditionValue1": 0,
+        "conditionValue2": 0,
+        "startTime": 1798686000,
+        "endTime": 1801364399
+      },
+      {
+        "chatStampMstId": 346,
+        "name": "美味しい！",
+        "characterMstId": 114,
+        "type": 3,
+        "howToGetText": "おせち料理に願いを込めて【個人】特別ミッションで入手可能",
+        "transitionSceneName": "NULL",
+        "conditionValue1": 0,
+        "conditionValue2": 0,
+        "startTime": 1798686000,
+        "endTime": 1799852399
       },
       {
         "chatStampMstId": 362,

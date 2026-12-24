@@ -1453,6 +1453,15 @@
         "text": "皆さんのために一肌脱ぎますわ"
       },
       {
+        "ingameVoiceMstId": 3106004,
+        "type": 106,
+        "characterMstId": 3,
+        "styleType": 395,
+        "targetCharacterMstId": 0,
+        "cueName": "cv_battle_001_003-all_rareskill_01",
+        "text": "皆さんのために一肌脱ぎますわ"
+      },
+      {
         "ingameVoiceMstId": 3107001,
         "type": 107,
         "characterMstId": 3,
@@ -4697,6 +4706,15 @@
         "type": 106,
         "characterMstId": 8,
         "styleType": 389,
+        "targetCharacterMstId": 0,
+        "cueName": "cv_battle_001_008-all_rareskill_01",
+        "text": "絶対、外さない…っ！"
+      },
+      {
+        "ingameVoiceMstId": 8106005,
+        "type": 106,
+        "characterMstId": 8,
+        "styleType": 395,
         "targetCharacterMstId": 0,
         "cueName": "cv_battle_001_008-all_rareskill_01",
         "text": "絶対、外さない…っ！"
@@ -51439,6 +51457,15 @@
         "text": "戦況は常に移ろうものよ！"
       },
       {
+        "ingameVoiceMstId": 114106004,
+        "type": 106,
+        "characterMstId": 114,
+        "styleType": 395,
+        "targetCharacterMstId": 0,
+        "cueName": "cv_battle_001_114-all_tactics_02",
+        "text": "戦況は常に移ろうものよ！"
+      },
+      {
         "ingameVoiceMstId": 114107001,
         "type": 107,
         "characterMstId": 114,
@@ -51968,6 +51995,15 @@
         "targetCharacterMstId": 0,
         "cueName": "cv_battle_001_115-all_tactics_01",
         "text": "これはどうや！"
+      },
+      {
+        "ingameVoiceMstId": 115106004,
+        "type": 106,
+        "characterMstId": 115,
+        "styleType": 395,
+        "targetCharacterMstId": 0,
+        "cueName": "cv_battle_001_115-all_tactics_02",
+        "text": "うちの案でいこか！"
       },
       {
         "ingameVoiceMstId": 115107001,

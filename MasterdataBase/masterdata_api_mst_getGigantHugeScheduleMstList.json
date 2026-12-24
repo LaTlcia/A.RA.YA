@@ -609,6 +609,17 @@
         "endTime": 1789570799
       },
       {
+        "gigantHugeScheduleMstId": 201401,
+        "gigantHugeMapMstId": 2014,
+        "reprintNum": 0,
+        "multiScoreEventGroupId": 14,
+        "multiScoreRankingId": 1,
+        "multiScoreRankingName": "第14回ギガント級共闘戦",
+        "multiScoreGigantHugeRankingRewardGroupId": 50141,
+        "startTime": 1798945200,
+        "endTime": 1799506799
+      },
+      {
         "gigantHugeScheduleMstId": 300100,
         "gigantHugeMapMstId": 3001,
         "reprintNum": 0,
@@ -750,6 +761,17 @@
         "multiScoreGigantHugeRankingRewardGroupId": 50131,
         "startTime": 1789009200,
         "endTime": 1789570799
+      },
+      {
+        "gigantHugeScheduleMstId": 301401,
+        "gigantHugeMapMstId": 3014,
+        "reprintNum": 0,
+        "multiScoreEventGroupId": 14,
+        "multiScoreRankingId": 1,
+        "multiScoreRankingName": "第14回ギガント級共闘戦",
+        "multiScoreGigantHugeRankingRewardGroupId": 50141,
+        "startTime": 1798945200,
+        "endTime": 1799506799
       },
       {
         "gigantHugeScheduleMstId": 400100,
@@ -937,6 +959,17 @@
         "multiScoreGigantHugeRankingRewardGroupId": 50131,
         "startTime": 1789009200,
         "endTime": 1789570799
+      },
+      {
+        "gigantHugeScheduleMstId": 501401,
+        "gigantHugeMapMstId": 5014,
+        "reprintNum": 0,
+        "multiScoreEventGroupId": 14,
+        "multiScoreRankingId": 1,
+        "multiScoreRankingName": "第14回ギガント級共闘戦",
+        "multiScoreGigantHugeRankingRewardGroupId": 50141,
+        "startTime": 1798945200,
+        "endTime": 1799506799
       }
     ]
   }

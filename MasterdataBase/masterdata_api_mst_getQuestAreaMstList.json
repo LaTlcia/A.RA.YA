@@ -1724,6 +1724,30 @@
         "hasNextComingSoon": false
       },
       {
+        "questAreaMstId": 172101,
+        "questMapMstId": 172,
+        "name": "特別イベント",
+        "description": "クリスマスクエスト",
+        "mode": 1,
+        "hasNextComingSoon": false
+      },
+      {
+        "questAreaMstId": 173101,
+        "questMapMstId": 173,
+        "name": "特別イベント",
+        "description": "2026年ありがとう！クエスト",
+        "mode": 1,
+        "hasNextComingSoon": false
+      },
+      {
+        "questAreaMstId": 174101,
+        "questMapMstId": 174,
+        "name": "特別イベント",
+        "description": "2027年もよろしくねクエスト",
+        "mode": 1,
+        "hasNextComingSoon": false
+      },
+      {
         "questAreaMstId": 201101,
         "questMapMstId": 201,
         "name": "メダルイベント",
@@ -3742,6 +3766,14 @@
       {
         "questAreaMstId": 381101,
         "questMapMstId": 381,
+        "name": "ミニイベント",
+        "description": "ふじの食堂",
+        "mode": 1,
+        "hasNextComingSoon": false
+      },
+      {
+        "questAreaMstId": 382101,
+        "questMapMstId": 382,
         "name": "ミニイベント",
         "description": "ふじの食堂",
         "mode": 1,
@@ -6064,6 +6096,22 @@
         "questMapMstId": 840,
         "name": "メダルイベント",
         "description": "白銀のスノーホリデー",
+        "mode": 2,
+        "hasNextComingSoon": false
+      },
+      {
+        "questAreaMstId": 841101,
+        "questMapMstId": 841,
+        "name": "メダルイベント",
+        "description": "おせち料理に願いを込めて",
+        "mode": 1,
+        "hasNextComingSoon": false
+      },
+      {
+        "questAreaMstId": 841201,
+        "questMapMstId": 841,
+        "name": "メダルイベント",
+        "description": "おせち料理に願いを込めて",
         "mode": 2,
         "hasNextComingSoon": false
       },

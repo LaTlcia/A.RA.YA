@@ -16732,6 +16732,134 @@
         "num": 1
       },
       {
+        "loginBonusRewardMstId": 1020300,
+        "loginBonusMstId": 10203,
+        "dayCount": 1,
+        "objectType": 5,
+        "objectId": 4006623,
+        "num": 3
+      },
+      {
+        "loginBonusRewardMstId": 1020301,
+        "loginBonusMstId": 10203,
+        "dayCount": 2,
+        "objectType": 5,
+        "objectId": 1026801,
+        "num": 1
+      },
+      {
+        "loginBonusRewardMstId": 1020302,
+        "loginBonusMstId": 10203,
+        "dayCount": 3,
+        "objectType": 5,
+        "objectId": 4006623,
+        "num": 3
+      },
+      {
+        "loginBonusRewardMstId": 1020400,
+        "loginBonusMstId": 10204,
+        "dayCount": 1,
+        "objectType": 5,
+        "objectId": 1000300,
+        "num": 39
+      },
+      {
+        "loginBonusRewardMstId": 1020401,
+        "loginBonusMstId": 10204,
+        "dayCount": 2,
+        "objectType": 7,
+        "objectId": 0,
+        "num": 20260000
+      },
+      {
+        "loginBonusRewardMstId": 1020402,
+        "loginBonusMstId": 10204,
+        "dayCount": 3,
+        "objectType": 5,
+        "objectId": 4008124,
+        "num": 3
+      },
+      {
+        "loginBonusRewardMstId": 1020500,
+        "loginBonusMstId": 10205,
+        "dayCount": 1,
+        "objectType": 5,
+        "objectId": 4008124,
+        "num": 2
+      },
+      {
+        "loginBonusRewardMstId": 1020501,
+        "loginBonusMstId": 10205,
+        "dayCount": 2,
+        "objectType": 7,
+        "objectId": 0,
+        "num": 20270000
+      },
+      {
+        "loginBonusRewardMstId": 1020502,
+        "loginBonusMstId": 10205,
+        "dayCount": 3,
+        "objectType": 5,
+        "objectId": 1026901,
+        "num": 1
+      },
+      {
+        "loginBonusRewardMstId": 1020600,
+        "loginBonusMstId": 10206,
+        "dayCount": 1,
+        "objectType": 5,
+        "objectId": 1008300,
+        "num": 100
+      },
+      {
+        "loginBonusRewardMstId": 1020601,
+        "loginBonusMstId": 10206,
+        "dayCount": 2,
+        "objectType": 5,
+        "objectId": 1000300,
+        "num": 10
+      },
+      {
+        "loginBonusRewardMstId": 1020602,
+        "loginBonusMstId": 10206,
+        "dayCount": 3,
+        "objectType": 5,
+        "objectId": 4000100,
+        "num": 100
+      },
+      {
+        "loginBonusRewardMstId": 1020603,
+        "loginBonusMstId": 10206,
+        "dayCount": 4,
+        "objectType": 5,
+        "objectId": 1026701,
+        "num": 1
+      },
+      {
+        "loginBonusRewardMstId": 1020604,
+        "loginBonusMstId": 10206,
+        "dayCount": 5,
+        "objectType": 5,
+        "objectId": 1008300,
+        "num": 100
+      },
+      {
+        "loginBonusRewardMstId": 1020605,
+        "loginBonusMstId": 10206,
+        "dayCount": 6,
+        "objectType": 5,
+        "objectId": 4000100,
+        "num": 100
+      },
+      {
+        "loginBonusRewardMstId": 1020606,
+        "loginBonusMstId": 10206,
+        "dayCount": 7,
+        "objectType": 5,
+        "objectId": 1026801,
+        "num": 1
+      },
+      {
         "loginBonusRewardMstId": 10037001,
         "loginBonusMstId": 10037,
         "dayCount": 1,

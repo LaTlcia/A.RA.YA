@@ -15162,6 +15162,17 @@
         "endTime": -62170017539
       },
       {
+        "eventStoryMstId": 38210101,
+        "questStageMstId": 38210101,
+        "title": "三十八品目 DXチョコパフェレジスタルト",
+        "isFullVoice": false,
+        "fileName1": "story_mini_dining_38",
+        "fileName2": "",
+        "imageId": 0,
+        "startTime": 1798642800,
+        "endTime": -62170017539
+      },
+      {
         "eventStoryMstId": 70110111,
         "questStageMstId": 70110111,
         "title": "1話:終わらない夏-1",
@@ -28777,6 +28788,83 @@
         "fileName2": "",
         "imageId": 170104,
         "startTime": 1797562800,
+        "endTime": -62170017539
+      },
+      {
+        "eventStoryMstId": 84110111,
+        "questStageMstId": 84110111,
+        "title": "1話:新年会と故郷の味-1",
+        "isFullVoice": false,
+        "fileName1": "story_event_hiyashin_01",
+        "fileName2": "",
+        "imageId": 171101,
+        "startTime": 1798686000,
+        "endTime": -62170017539
+      },
+      {
+        "eventStoryMstId": 84110112,
+        "questStageMstId": 84110112,
+        "title": "1話:新年会と故郷の味-2",
+        "isFullVoice": false,
+        "fileName1": "story_event_hiyashin_02",
+        "fileName2": "",
+        "imageId": 171102,
+        "startTime": 1798686000,
+        "endTime": -62170017539
+      },
+      {
+        "eventStoryMstId": 84110113,
+        "questStageMstId": 84110113,
+        "title": "2話:レッツ新春クッキング！-1",
+        "isFullVoice": false,
+        "fileName1": "story_event_hiyashin_03",
+        "fileName2": "",
+        "imageId": 171103,
+        "startTime": 1798686000,
+        "endTime": -62170017539
+      },
+      {
+        "eventStoryMstId": 84110114,
+        "questStageMstId": 84110114,
+        "title": "2話:レッツ新春クッキング！-2",
+        "isFullVoice": false,
+        "fileName1": "story_event_hiyashin_04",
+        "fileName2": "",
+        "imageId": 171104,
+        "startTime": 1798686000,
+        "endTime": -62170017539
+      },
+      {
+        "eventStoryMstId": 84110115,
+        "questStageMstId": 84110115,
+        "title": "2話:レッツ新春クッキング！-3",
+        "isFullVoice": false,
+        "fileName1": "story_event_hiyashin_05",
+        "fileName2": "",
+        "imageId": 171105,
+        "startTime": 1798686000,
+        "endTime": -62170017539
+      },
+      {
+        "eventStoryMstId": 84110116,
+        "questStageMstId": 84110116,
+        "title": "3話:みんなのおせち-1",
+        "isFullVoice": false,
+        "fileName1": "story_event_hiyashin_06",
+        "fileName2": "",
+        "imageId": 171106,
+        "startTime": 1798686000,
+        "endTime": -62170017539
+      },
+      {
+        "eventStoryMstId": 84110117,
+        "questStageMstId": 84110117,
+        "title": "3話:みんなのおせち-2",
+        "isFullVoice": false,
+        "fileName1": "story_event_hiyashin_07",
+        "fileName2": "",
+        "imageId": 171107,
+        "startTime": 1798686000,
         "endTime": -62170017539
       },
       {

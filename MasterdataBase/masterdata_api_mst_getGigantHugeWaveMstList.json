@@ -1096,6 +1096,27 @@
         "dropRewardMaxNum": 0
       },
       {
+        "gigantHugeWaveMstId": 20140101,
+        "gigantHugeStageMstId": 201401,
+        "appearanceGroupId": 20140101,
+        "dropRewardMinNum": 0,
+        "dropRewardMaxNum": 0
+      },
+      {
+        "gigantHugeWaveMstId": 20140201,
+        "gigantHugeStageMstId": 201402,
+        "appearanceGroupId": 20140201,
+        "dropRewardMinNum": 0,
+        "dropRewardMaxNum": 0
+      },
+      {
+        "gigantHugeWaveMstId": 20140301,
+        "gigantHugeStageMstId": 201403,
+        "appearanceGroupId": 20140301,
+        "dropRewardMinNum": 0,
+        "dropRewardMaxNum": 0
+      },
+      {
         "gigantHugeWaveMstId": 30010101,
         "gigantHugeStageMstId": 300101,
         "appearanceGroupId": 30010101,
@@ -1295,6 +1316,27 @@
         "gigantHugeWaveMstId": 30130301,
         "gigantHugeStageMstId": 301303,
         "appearanceGroupId": 30130301,
+        "dropRewardMinNum": 0,
+        "dropRewardMaxNum": 0
+      },
+      {
+        "gigantHugeWaveMstId": 30140101,
+        "gigantHugeStageMstId": 301401,
+        "appearanceGroupId": 30140101,
+        "dropRewardMinNum": 0,
+        "dropRewardMaxNum": 0
+      },
+      {
+        "gigantHugeWaveMstId": 30140201,
+        "gigantHugeStageMstId": 301402,
+        "appearanceGroupId": 30140201,
+        "dropRewardMinNum": 0,
+        "dropRewardMaxNum": 0
+      },
+      {
+        "gigantHugeWaveMstId": 30140301,
+        "gigantHugeStageMstId": 301403,
+        "appearanceGroupId": 30140301,
         "dropRewardMinNum": 0,
         "dropRewardMaxNum": 0
       },
@@ -1575,6 +1617,27 @@
         "gigantHugeWaveMstId": 50130301,
         "gigantHugeStageMstId": 501303,
         "appearanceGroupId": 50130301,
+        "dropRewardMinNum": 0,
+        "dropRewardMaxNum": 0
+      },
+      {
+        "gigantHugeWaveMstId": 50140101,
+        "gigantHugeStageMstId": 501401,
+        "appearanceGroupId": 50140101,
+        "dropRewardMinNum": 0,
+        "dropRewardMaxNum": 0
+      },
+      {
+        "gigantHugeWaveMstId": 50140201,
+        "gigantHugeStageMstId": 501402,
+        "appearanceGroupId": 50140201,
+        "dropRewardMinNum": 0,
+        "dropRewardMaxNum": 0
+      },
+      {
+        "gigantHugeWaveMstId": 50140301,
+        "gigantHugeStageMstId": 501403,
+        "appearanceGroupId": 50140301,
         "dropRewardMinNum": 0,
         "dropRewardMaxNum": 0
       }

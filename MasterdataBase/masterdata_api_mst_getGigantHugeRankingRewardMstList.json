@@ -644,6 +644,60 @@
         "gigantHugeRankingRewardGroupId": 50131,
         "rankingNum": 9999,
         "rewardGroupId": 5013109
+      },
+      {
+        "gigantHugeRankingRewardMstId": 50141001,
+        "gigantHugeRankingRewardGroupId": 50141,
+        "rankingNum": 1,
+        "rewardGroupId": 5014101
+      },
+      {
+        "gigantHugeRankingRewardMstId": 50141002,
+        "gigantHugeRankingRewardGroupId": 50141,
+        "rankingNum": 10,
+        "rewardGroupId": 5014102
+      },
+      {
+        "gigantHugeRankingRewardMstId": 50141003,
+        "gigantHugeRankingRewardGroupId": 50141,
+        "rankingNum": 50,
+        "rewardGroupId": 5014103
+      },
+      {
+        "gigantHugeRankingRewardMstId": 50141004,
+        "gigantHugeRankingRewardGroupId": 50141,
+        "rankingNum": 100,
+        "rewardGroupId": 5014104
+      },
+      {
+        "gigantHugeRankingRewardMstId": 50141005,
+        "gigantHugeRankingRewardGroupId": 50141,
+        "rankingNum": 300,
+        "rewardGroupId": 5014105
+      },
+      {
+        "gigantHugeRankingRewardMstId": 50141006,
+        "gigantHugeRankingRewardGroupId": 50141,
+        "rankingNum": 500,
+        "rewardGroupId": 5014106
+      },
+      {
+        "gigantHugeRankingRewardMstId": 50141007,
+        "gigantHugeRankingRewardGroupId": 50141,
+        "rankingNum": 1000,
+        "rewardGroupId": 5014107
+      },
+      {
+        "gigantHugeRankingRewardMstId": 50141008,
+        "gigantHugeRankingRewardGroupId": 50141,
+        "rankingNum": 2000,
+        "rewardGroupId": 5014108
+      },
+      {
+        "gigantHugeRankingRewardMstId": 50141009,
+        "gigantHugeRankingRewardGroupId": 50141,
+        "rankingNum": 9999,
+        "rewardGroupId": 5014109
       }
     ]
   }

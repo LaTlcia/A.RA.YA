@@ -772,6 +772,30 @@
         "num": 1
       },
       {
+        "gigantHugeRewardGroupMstId": 201401,
+        "rewardGroupId": 201401,
+        "rewardType": 3,
+        "objectType": 5,
+        "objectId": 1026701,
+        "num": 1
+      },
+      {
+        "gigantHugeRewardGroupMstId": 201402,
+        "rewardGroupId": 201402,
+        "rewardType": 3,
+        "objectType": 5,
+        "objectId": 1026701,
+        "num": 1
+      },
+      {
+        "gigantHugeRewardGroupMstId": 201403,
+        "rewardGroupId": 201403,
+        "rewardType": 3,
+        "objectType": 5,
+        "objectId": 1026701,
+        "num": 1
+      },
+      {
         "gigantHugeRewardGroupMstId": 202100,
         "rewardGroupId": 20201,
         "rewardType": 1,
@@ -1257,6 +1281,30 @@
         "rewardType": 3,
         "objectType": 5,
         "objectId": 1018600,
+        "num": 1
+      },
+      {
+        "gigantHugeRewardGroupMstId": 301401,
+        "rewardGroupId": 301401,
+        "rewardType": 3,
+        "objectType": 5,
+        "objectId": 1026801,
+        "num": 2
+      },
+      {
+        "gigantHugeRewardGroupMstId": 301402,
+        "rewardGroupId": 301402,
+        "rewardType": 3,
+        "objectType": 5,
+        "objectId": 1026801,
+        "num": 3
+      },
+      {
+        "gigantHugeRewardGroupMstId": 301403,
+        "rewardGroupId": 301403,
+        "rewardType": 3,
+        "objectType": 5,
+        "objectId": 1015600,
         "num": 1
       },
       {
@@ -2601,6 +2649,38 @@
         "rewardType": 3,
         "objectType": 21,
         "objectId": 50013,
+        "num": 1
+      },
+      {
+        "gigantHugeRewardGroupMstId": 501401,
+        "rewardGroupId": 501401,
+        "rewardType": 3,
+        "objectType": 5,
+        "objectId": 1026901,
+        "num": 1
+      },
+      {
+        "gigantHugeRewardGroupMstId": 501402,
+        "rewardGroupId": 501402,
+        "rewardType": 3,
+        "objectType": 5,
+        "objectId": 1026901,
+        "num": 2
+      },
+      {
+        "gigantHugeRewardGroupMstId": 501403,
+        "rewardGroupId": 501403,
+        "rewardType": 3,
+        "objectType": 5,
+        "objectId": 1026901,
+        "num": 2
+      },
+      {
+        "gigantHugeRewardGroupMstId": 501404,
+        "rewardGroupId": 501403,
+        "rewardType": 3,
+        "objectType": 21,
+        "objectId": 50014,
         "num": 1
       },
       {

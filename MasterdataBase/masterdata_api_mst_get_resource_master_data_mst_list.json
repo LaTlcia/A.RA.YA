@@ -5,8 +5,8 @@
     "mstList": [
       {
         "method": "getBannerMstList",
-        "size": 1230591,
-        "hash": "a82e7de610bdfdac7f485dfea796590d"
+        "size": 1241158,
+        "hash": "01b590e4ec548c3dbdbd857cd77dcc5e"
       },
       {
         "method": "getBattleAuraMstList",
@@ -35,8 +35,8 @@
       },
       {
         "method": "getCardMstList",
-        "size": 4528923,
-        "hash": "cadd5b46f9deae3bd497407d97adfdeb"
+        "size": 4550315,
+        "hash": "e5c46f7a525a819aa68116143f832f9f"
       },
       {
         "method": "getCardStoryMstList",
@@ -45,13 +45,13 @@
       },
       {
         "method": "getCardSuperAwakeningCardTypeMstList",
-        "size": 1570548,
-        "hash": "d2275eb1eb856dfcc078a01f06a9c1da"
+        "size": 1588732,
+        "hash": "36d99e54566551bd9652cfd928d837a3"
       },
       {
         "method": "getCardSuperAwakeningMstList",
-        "size": 184161,
-        "hash": "3a9f29f2ea2a6109d028b1f531bcdbd3"
+        "size": 186289,
+        "hash": "f2c2ca02b50eb3d1ef38aa18643f7457"
       },
       {
         "method": "getCharacterFrameMstList",
@@ -65,8 +65,8 @@
       },
       {
         "method": "getCharacterJobAwakeningMstList",
-        "size": 170718,
-        "hash": "2803dffc32474c10083857a33ba66cbb"
+        "size": 171888,
+        "hash": "5fc15704c4db583959a7c1630477692e"
       },
       {
         "method": "getCharacterJobLevelUpMstList",
@@ -75,8 +75,8 @@
       },
       {
         "method": "getCharacterJobMstList",
-        "size": 1178307,
-        "hash": "827f1340740301e01a2074842109f8df"
+        "size": 1183925,
+        "hash": "723e8ff30be1e12911264f31e10b22a5"
       },
       {
         "method": "getCharacterJobResourceMappingMstList",
@@ -85,13 +85,13 @@
       },
       {
         "method": "getCharacterJobSkillDirectionMstList",
-        "size": 133517,
-        "hash": "a6ff46e78ba15b7a1eeb593f9976d1a0"
+        "size": 134139,
+        "hash": "f6a67e0dfe8bf8d0ad9cd03df3ab738c"
       },
       {
         "method": "getCharacterJobSkillMstList",
-        "size": 1549757,
-        "hash": "43daf945b2e924cbe989e5528f7692fe"
+        "size": 1573197,
+        "hash": "f91fb0877db3771d606275445335ec49"
       },
       {
         "method": "getCharacterJobSpecialSkillEffectMstList",
@@ -100,8 +100,8 @@
       },
       {
         "method": "getCharacterJobSpecialSkillMstList",
-        "size": 1092795,
-        "hash": "a9456082ac0141cd08dd931a35af6ac5"
+        "size": 1108041,
+        "hash": "fe1f80981e7f0dbdc0559868d5cd5fdf"
       },
       {
         "method": "getCharacterMstList",
@@ -125,13 +125,13 @@
       },
       {
         "method": "getChatStampMstList",
-        "size": 97340,
-        "hash": "ad3fd9a1f1b34ba064b105029be3aabe"
+        "size": 98199,
+        "hash": "6d2055b6b914ac74983e226b14b81e0b"
       },
       {
         "method": "getCollectionPublicationRestrictionsMstList",
-        "size": 868768,
-        "hash": "a54cf672370014e9c3421ffa11b87208"
+        "size": 872294,
+        "hash": "eeb8922183bb66045a688068c224f721"
       },
       {
         "method": "getCopyrightMstList",
@@ -155,8 +155,8 @@
       },
       {
         "method": "getEventStoryMstList",
-        "size": 565713,
-        "hash": "596f1c96dd6c3d9b33125f4014a4e773"
+        "size": 567521,
+        "hash": "cf7ce0ccfa8404fb5db915a6f3661b64"
       },
       {
         "method": "getGardenMstList",
@@ -180,13 +180,13 @@
       },
       {
         "method": "getGigantHugeEnemySkillEffectMstList",
-        "size": 86307,
-        "hash": "801dab289dd5f394ae796b9053bf8761"
+        "size": 119274,
+        "hash": "cb6c3f7b0faab344b1bab96d2eeda675"
       },
       {
         "method": "getGigantHugeMapMstList",
-        "size": 33812,
-        "hash": "0d574babec88a02760d0d91f3cc4dbde"
+        "size": 35253,
+        "hash": "d586e7ae1ec52f31efdc46aff55ec080"
       },
       {
         "method": "getGigantHugeMissionMstModelList",
@@ -195,28 +195,28 @@
       },
       {
         "method": "getGigantHugeRankingRewardGroupMstList",
-        "size": 43856,
-        "hash": "671d4568f20c4f87ff7072b603cb5c88"
+        "size": 47568,
+        "hash": "8f2d8950c8542afe64de2c312a439d29"
       },
       {
         "method": "getGigantHugeRankingRewardMstList",
-        "size": 12031,
-        "hash": "e05c7773f442436edf7d56bb13183c53"
+        "size": 13047,
+        "hash": "847641a18afb3a821ce4e676c8b65bb2"
       },
       {
         "method": "getGigantHugeRewardGroupMstModelList",
-        "size": 196723,
-        "hash": "9a4e20673df3abdb60e88efaadf03fad"
+        "size": 197952,
+        "hash": "ca8044a4c398903a616968eeeeb704fb"
       },
       {
         "method": "getGigantHugeScheduleMstList",
-        "size": 21590,
-        "hash": "e4380a6c47369ebb480950899d1cbb86"
+        "size": 22427,
+        "hash": "33e24bc5152de185ced12ae05760dd61"
       },
       {
         "method": "getGigantHugeStageMstModelList",
-        "size": 155043,
-        "hash": "b56c98de4998b5a68a5b6a1c0e126fd5"
+        "size": 161033,
+        "hash": "d613dcbf5566b5037b739ce98058aeae"
       },
       {
         "method": "getGigantHugeStoryMstModelList",
@@ -230,8 +230,8 @@
       },
       {
         "method": "getGigantHugeWaveMstList",
-        "size": 27132,
-        "hash": "3a6af1dffa13eff53b86a9626b5519dd"
+        "size": 28239,
+        "hash": "398931b3c79f7b33d476f0335c0879ce"
       },
       {
         "method": "getGrandGvgMstList",
@@ -270,8 +270,8 @@
       },
       {
         "method": "getGuildTitleMstList",
-        "size": 3028036,
-        "hash": "5092abffb969f21bf4f59ca18c08f56b"
+        "size": 3029807,
+        "hash": "b7bc0252b6ec26e653ad6eab1c84c6fc"
       },
       {
         "method": "getGveAreaMstList",
@@ -365,13 +365,13 @@
       },
       {
         "method": "getIngameVoiceMstList",
-        "size": 1052895,
-        "hash": "0aa54da8a4ea80e4bb216236fd3c4f8a"
+        "size": 1053592,
+        "hash": "d5a7ef53dac71796cb709ac871713ada"
       },
       {
         "method": "getItemMstList",
-        "size": 2727663,
-        "hash": "23937cd1cd39a7727d262344324f9e5b"
+        "size": 2766371,
+        "hash": "3c52d70dd3de0f7b722a8d406b9ec69f"
       },
       {
         "method": "getLegendarySkillGroupMstList",
@@ -420,13 +420,13 @@
       },
       {
         "method": "getLoginBonusMstList",
-        "size": 75971,
-        "hash": "12e857467953ed692d62d02d61666e9d"
+        "size": 77013,
+        "hash": "1d50585d5c4a6c9b102440bd83b128d6"
       },
       {
         "method": "getLoginBonusRewardMstList",
-        "size": 238250,
-        "hash": "a1269b07c6a2232f12b541fd2966e163"
+        "size": 239862,
+        "hash": "896241651bc70af796cd64a12576e284"
       },
       {
         "method": "getMapLinkMstList",
@@ -440,13 +440,13 @@
       },
       {
         "method": "getMedalTradeMstList",
-        "size": 17637266,
-        "hash": "2f53a792ef27ed871cd8eb628f622865"
+        "size": 18425016,
+        "hash": "20f72a40694e10704de843f56896c164"
       },
       {
         "method": "getMedalTradeSeriesMstList",
-        "size": 620942,
-        "hash": "ac4f5b6944f05dccc8f42d1f785ae672"
+        "size": 630846,
+        "hash": "d2e8490649d85e3a5fff7b7699608f95"
       },
       {
         "method": "getMiniTutorialMaterialMstList",
@@ -465,13 +465,13 @@
       },
       {
         "method": "getMissionMstList",
-        "size": 6343463,
-        "hash": "edc724a1c8259ff314cba08d5dd0bbca"
+        "size": 6366112,
+        "hash": "a58fb23ab0effb8b17ca67775a71e363"
       },
       {
         "method": "getMissionTitleMstList",
-        "size": 215302,
-        "hash": "2f31a9071fdf3eb1b1cf836baf7644a0"
+        "size": 216494,
+        "hash": "f80ded95290f0609734fa931371122b0"
       },
       {
         "method": "getMissionTransitionMstList",
@@ -480,8 +480,8 @@
       },
       {
         "method": "getMovieMstList",
-        "size": 85766,
-        "hash": "bbf85fe24ec07558380738a2b32d4a5e"
+        "size": 85969,
+        "hash": "add0f19253f83df28fb9a61da717e728"
       },
       {
         "method": "getMusicCopyrightMstList",
@@ -490,13 +490,13 @@
       },
       {
         "method": "getNicknameMstList",
-        "size": 78199,
-        "hash": "c937458f991b9640ce8da2218b2a9cdb"
+        "size": 78322,
+        "hash": "701f6ffffe23bb147a0d61bf114b4650"
       },
       {
         "method": "getOptionBgmMstList",
         "size": 37100,
-        "hash": "943157b20aa2b291820f2eb7d044df19"
+        "hash": "7f19659f953f81ac474639fccadd560e"
       },
       {
         "method": "getPlotRubyDirectionMstList",
@@ -505,18 +505,18 @@
       },
       {
         "method": "getPveMapMstList",
-        "size": 3405,
-        "hash": "8de4bc2155f600749dedc55e3c867a6e"
+        "size": 4269,
+        "hash": "47a4a6f5abd4ac61ce697ee041425130"
       },
       {
         "method": "getPvePlayRewardMstList",
-        "size": 8858,
-        "hash": "051de4b5a65d56867bb463b815d6a4ef"
+        "size": 11228,
+        "hash": "37248fdb8cba2fd60e8943f99db9ecbb"
       },
       {
         "method": "getPveRankingRewardMstList",
-        "size": 60953,
-        "hash": "5b46d4623e6854d4507ba5804d3ad085"
+        "size": 77153,
+        "hash": "1ee00ebdd9ae223bcd9b543bf731c08a"
       },
       {
         "method": "getPveRewardGroupMstList",
@@ -525,28 +525,28 @@
       },
       {
         "method": "getPveScoreRewardMstList",
-        "size": 289339,
-        "hash": "a088c400cc31df79478520240ddbb60a"
+        "size": 367855,
+        "hash": "db937ddbb05d2517a20d5608128c358b"
       },
       {
         "method": "getPveStageMstList",
-        "size": 83785,
-        "hash": "79125aa11b8722be8713a532e00d6293"
+        "size": 105640,
+        "hash": "2f7dbab2eebaa3b596a522e29d345447"
       },
       {
         "method": "getPveTipsMstList",
-        "size": 30063,
-        "hash": "b30e218cfb0e0a30c1adb57841fff186"
+        "size": 38163,
+        "hash": "583ea99aecf1eed3e822216519d0242c"
       },
       {
         "method": "getPveWaveMstList",
-        "size": 234804,
-        "hash": "5e1056b05738aad90bc8d83cc145570d"
+        "size": 363837,
+        "hash": "cf356878a3c77f8fd2ee429a69dda29d"
       },
       {
         "method": "getQuestAreaMstList",
-        "size": 103022,
-        "hash": "f8ac2bd0c819fe39e2119198744efee5"
+        "size": 103850,
+        "hash": "7de868f818005c6bf0c1ba26c82f50b2"
       },
       {
         "method": "getQuestCampaignMstList",
@@ -555,8 +555,8 @@
       },
       {
         "method": "getQuestCardBonusRateMstList",
-        "size": 263882,
-        "hash": "4091a8aa6084073eeaaea9d3db0aed1f"
+        "size": 265047,
+        "hash": "aa6c79cec66ab7dce298c03658c496ab"
       },
       {
         "method": "getQuestEnemyEnhanceMstList",
@@ -575,8 +575,8 @@
       },
       {
         "method": "getQuestEventMedalMstList",
-        "size": 38149,
-        "hash": "334552be2aa153db437319a36d95f6eb"
+        "size": 38286,
+        "hash": "8fde42f133bf7e16f8634b9aebbe76bc"
       },
       {
         "method": "getQuestEventMedalRewardMstList",
@@ -585,8 +585,8 @@
       },
       {
         "method": "getQuestMapMstList",
-        "size": 205432,
-        "hash": "3be6f5e8e4c46a40d2d704140bcc8d3b"
+        "size": 207787,
+        "hash": "6ea4b495f89a9c293522afc203c62cd5"
       },
       {
         "method": "getQuestMissionMstList",
@@ -610,18 +610,18 @@
       },
       {
         "method": "getQuestScheduleMstList",
-        "size": 115698,
-        "hash": "0f3d582d90c560f75067029e0c0a3ab3"
+        "size": 116883,
+        "hash": "5e9205ad7541b02a7bd2832252be2dec"
       },
       {
         "method": "getQuestStageConditionMstList",
-        "size": 312349,
-        "hash": "cc2b672de401e3e7c0420045b03e5892"
+        "size": 314684,
+        "hash": "1278923343198915b57dae8647d2ce32"
       },
       {
         "method": "getQuestStageMstList",
-        "size": 6927943,
-        "hash": "c6641cdc4fa868f50eb31f88e1058c39"
+        "size": 6958175,
+        "hash": "ec6016d0aeda9cf6dcb2729c45be6ba2"
       },
       {
         "method": "getQuestStoryMstList",
@@ -645,8 +645,8 @@
       },
       {
         "method": "getQuestWaveMstList",
-        "size": 2774917,
-        "hash": "54921c904a5f54f782ff846beaef8c4a"
+        "size": 2790658,
+        "hash": "0857798925892bf55b6c14410c31adc0"
       },
       {
         "method": "getRareSkillConditionGroupMstList",
@@ -660,13 +660,13 @@
       },
       {
         "method": "getRareSkillDetailDirectionMstList",
-        "size": 20721,
-        "hash": "7a788e057fa1587e2bd69536a9cdbed1"
+        "size": 21101,
+        "hash": "fd02e098e2e69aadfc6a5610667846d1"
       },
       {
         "method": "getRareSkillResourceDirectionMstList",
-        "size": 13600,
-        "hash": "db5176230e7df7ddf585cec3cc511c6e"
+        "size": 13927,
+        "hash": "e7a1af1d77a1ea3d11c543149fba1db1"
       },
       {
         "method": "getRecycleMedalCardMstList",
@@ -680,13 +680,13 @@
       },
       {
         "method": "getShopDetailMstList",
-        "size": 52798,
-        "hash": "f152106e2602955755c830f3fa72ff3d"
+        "size": 52869,
+        "hash": "1152798c4b5266bfce0cb739edb9761c"
       },
       {
         "method": "getShopMstList",
-        "size": 109283,
-        "hash": "709d1e9ac2232f8137b2bcd2e173cee5"
+        "size": 110144,
+        "hash": "36dff3356ab8784e9c4eb9b2a519837c"
       },
       {
         "method": "getSkillEffectMstList",
@@ -700,8 +700,8 @@
       },
       {
         "method": "getSkillMstList",
-        "size": 4681964,
-        "hash": "15c54adcd4d98451b6f81592fb301a27"
+        "size": 4824142,
+        "hash": "090e863af0f66c8b898d63dc19d60759"
       },
       {
         "method": "getSnsPostsMstList",
@@ -865,8 +865,8 @@
       },
       {
         "method": "gigantHugeMultiScoreRankingGroupMstList",
-        "size": 435,
-        "hash": "b3eafa7198797d07e7134fe8f32d9369"
+        "size": 433,
+        "hash": "a065f5cbb4cd41d4829a1976316a4f9d"
       }
     ]
   }

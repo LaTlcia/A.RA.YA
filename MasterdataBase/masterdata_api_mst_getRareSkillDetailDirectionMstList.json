@@ -1658,6 +1658,36 @@
         "rareSkillId": 142,
         "target": 2,
         "directionType": 4
+      },
+      {
+        "rareSkillDetailDirectionMstId": 282,
+        "rareSkillId": 143,
+        "target": 1,
+        "directionType": 1
+      },
+      {
+        "rareSkillDetailDirectionMstId": 283,
+        "rareSkillId": 143,
+        "target": 1,
+        "directionType": 2
+      },
+      {
+        "rareSkillDetailDirectionMstId": 284,
+        "rareSkillId": 144,
+        "target": 2,
+        "directionType": 3
+      },
+      {
+        "rareSkillDetailDirectionMstId": 285,
+        "rareSkillId": 144,
+        "target": 2,
+        "directionType": 4
+      },
+      {
+        "rareSkillDetailDirectionMstId": 286,
+        "rareSkillId": 145,
+        "target": 2,
+        "directionType": 4
       }
     ]
   }

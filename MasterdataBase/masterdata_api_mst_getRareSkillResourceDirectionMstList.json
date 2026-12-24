@@ -912,6 +912,27 @@
         "duplicationCategory": 1,
         "loopPattern": 2,
         "effectId": 13
+      },
+      {
+        "rareSkillResourceDirectionMstId": 143,
+        "iconName": "OriensRegister",
+        "duplicationCategory": 1,
+        "loopPattern": 1,
+        "effectId": 27
+      },
+      {
+        "rareSkillResourceDirectionMstId": 144,
+        "iconName": "OriensHeliosphere",
+        "duplicationCategory": 1,
+        "loopPattern": 2,
+        "effectId": 13
+      },
+      {
+        "rareSkillResourceDirectionMstId": 145,
+        "iconName": "OriensScales",
+        "duplicationCategory": 1,
+        "loopPattern": 2,
+        "effectId": 4
       }
     ]
   }

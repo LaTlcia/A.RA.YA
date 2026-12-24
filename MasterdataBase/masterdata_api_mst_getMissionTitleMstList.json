@@ -7683,10 +7683,59 @@
         "completeResourceId": 0
       },
       {
+        "missionTitleMstId": 11108,
+        "title": "おせち料理に願いを込めて【個人】",
+        "completeMissionMstId": 11108001,
+        "specialMissionImageId": 4,
+        "completeResourceId": 3417
+      },
+      {
+        "missionTitleMstId": 11109,
+        "title": "おせち料理に願いを込めて【レギオン】",
+        "completeMissionMstId": 11109001,
+        "specialMissionImageId": 4,
+        "completeResourceId": 3417
+      },
+      {
+        "missionTitleMstId": 11110,
+        "title": "おせち料理に願いを込めて【デイリー】",
+        "completeMissionMstId": 0,
+        "specialMissionImageId": 0,
+        "completeResourceId": 0
+      },
+      {
+        "missionTitleMstId": 11111,
+        "title": "クリスマスプレゼント",
+        "completeMissionMstId": 11111001,
+        "specialMissionImageId": 4,
+        "completeResourceId": 5148
+      },
+      {
+        "missionTitleMstId": 11112,
+        "title": "楓誕生日キャンペーン",
+        "completeMissionMstId": 0,
+        "specialMissionImageId": 0,
+        "completeResourceId": 0
+      },
+      {
+        "missionTitleMstId": 11113,
+        "title": "ギガント級共闘戦【特別】",
+        "completeMissionMstId": 11113001,
+        "specialMissionImageId": 4,
+        "completeResourceId": 0
+      },
+      {
         "missionTitleMstId": 11115,
         "title": "ラスバレ舞台PS最速抽選ミッション",
         "completeMissionMstId": 11115001,
         "specialMissionImageId": 4,
+        "completeResourceId": 0
+      },
+      {
+        "missionTitleMstId": 11121,
+        "title": "ラスバレ放送局を観よう！ミッション",
+        "completeMissionMstId": 0,
+        "specialMissionImageId": 0,
         "completeResourceId": 0
       },
       {
